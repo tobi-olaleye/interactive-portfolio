@@ -3,7 +3,7 @@ export const PROJECTS = [
     id: 'real-estate-analytics',
     title: 'Real Estate Analytics',
     type: 'Tableau Dashboard',
-    url: 'https://public.tableau.com/views/SuperSampleSuperstore/SuperDescriptive?:embed=y&:showVizHome=no',
+    url: 'https://public.tableau.com/views/DealFinder_17840846113320/AustinDealFinder?:embed=y&:showVizHome=no',
     docPath: './docs/real-estate-analytics.md',
     description: 'Pipeline transforming synthesized CSVs into custom SQL schema views, outputting to a Tableau dashboard.'
   },
